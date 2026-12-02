@@ -51,13 +51,13 @@
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   569 commits         █████░░░░░░░░░░░░░░░░░░░░   18.64 % 
-Tuesday                  458 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
+Monday                   569 commits         █████░░░░░░░░░░░░░░░░░░░░   18.63 % 
+Tuesday                  459 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.02 % 
 Wednesday                346 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.33 % 
-Thursday                 264 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.65 % 
+Thursday                 264 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.64 % 
 Friday                   230 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.53 % 
-Saturday                 478 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.66 % 
-Sunday                   708 commits         ██████░░░░░░░░░░░░░░░░░░░   23.19 % 
+Saturday                 478 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.65 % 
+Sunday                   709 commits         ██████░░░░░░░░░░░░░░░░░░░   23.21 % 
 ```
 
 
@@ -65,43 +65,43 @@ Sunday                   708 commits         ██████░░░░░�
 
 ```text
 💬 Programming Languages: 
-C#                       8 hrs 26 mins       ████████████████░░░░░░░░░   64.80 % 
-Python                   2 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.06 % 
-XAML                     1 hr 44 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
-XML                      17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
-HTML                     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.40 % 
+C#                       3 hrs 18 mins       ████████████████░░░░░░░░░   64.95 % 
+XAML                     51 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.97 % 
+Python                   30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 % 
+XML                      11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.89 % 
+Other                    6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.15 % 
 
 🔥 Editors: 
-Claude Code              10 hrs 45 mins      █████████████████████░░░░   82.55 % 
-VS Code                  2 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.45 % 
+Claude Code              4 hrs 34 mins       ███████████████████████░░   90.07 % 
+VS Code                  30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 45 mins (82.55%)
+⏱ AI Coding Time: 4 hrs 34 mins (90.07%)
 
-✍️ 2,690 lines written by AI, 155 lines written by hand (94.55% AI-written)
+✍️ 709 lines written by AI, 57 lines written by hand (92.56% AI-written)
 
-🔤 4,688,537 Input Tokens, 304,553 Output Tokens
+🔤 1,688,994 Input Tokens, 119,973 Output Tokens
 
-💵 $171.07 Estimated AI Cost This Week
+💵 $81.54 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 114 AI Prompts
+🧠 9 AI Sessions, 58 AI Prompts
 
-DeepSeek                 2,183 lines         ███████████████░░░░░░░░░░   60.22 % 
-GLM                      1,193 lines         ████████░░░░░░░░░░░░░░░░░   32.91 % 
-Opus                     249 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   06.87 % 
+GLM                      1,193 lines         █████████████████████░░░░   82.22 % 
+Opus                     249 lines           ████░░░░░░░░░░░░░░░░░░░░░   17.16 % 
+DeepSeek                 9 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 94.55% of written lines came from AI
-📝 Concise Prompter — average 228 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 49.2% of changed lines were hand-edited
+🤖 AI-Driven — 92.56% of written lines came from AI
+📝 Concise Prompter — average 372 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 14.24% of changed lines were hand-edited
 ```
 
 
- Last Updated on 01/12/2026 15:00:10 UTC
+ Last Updated on 02/12/2026 20:43:35 UTC
 <!--END_SECTION:waka-->
 
 ## License
