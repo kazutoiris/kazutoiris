@@ -51,13 +51,13 @@
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   569 commits         █████░░░░░░░░░░░░░░░░░░░░   18.34 % 
-Tuesday                  495 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.95 % 
-Wednesday                346 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.15 % 
-Thursday                 265 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.54 % 
-Friday                   230 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 % 
-Saturday                 479 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.44 % 
-Sunday                   719 commits         ██████░░░░░░░░░░░░░░░░░░░   23.17 % 
+Monday                   570 commits         █████░░░░░░░░░░░░░░░░░░░░   18.33 % 
+Tuesday                  500 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.08 % 
+Wednesday                346 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.13 % 
+Thursday                 265 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.52 % 
+Friday                   230 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.40 % 
+Saturday                 479 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.40 % 
+Sunday                   720 commits         ██████░░░░░░░░░░░░░░░░░░░   23.15 % 
 ```
 
 
@@ -65,23 +65,23 @@ Sunday                   719 commits         ██████░░░░░�
 
 ```text
 💬 Programming Languages: 
-Lua                      3 hrs 26 mins       ███████████████░░░░░░░░░░   61.33 % 
-Java                     57 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.00 % 
-TypeScript               31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.43 % 
-XML                      27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
-Markdown                 7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.14 % 
+Lua                      6 hrs 27 mins       ███████████████████░░░░░░   74.80 % 
+Java                     57 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.07 % 
+TypeScript               31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.14 % 
+XML                      27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.27 % 
+Markdown                 7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.40 % 
 
 🔥 Editors: 
-VS Code                  4 hrs               ██████████████████░░░░░░░   71.20 % 
-Claude Code              1 hr 37 mins        ███████░░░░░░░░░░░░░░░░░░   28.80 % 
+VS Code                  7 hrs               ████████████████████░░░░░   81.24 % 
+Claude Code              1 hr 37 mins        █████░░░░░░░░░░░░░░░░░░░░   18.76 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 37 mins (28.8%)
+⏱ AI Coding Time: 1 hr 37 mins (18.76%)
 
-✍️ 476 lines written by AI, 208 lines written by hand (69.59% AI-written)
+✍️ 476 lines written by AI, 342 lines written by hand (58.19% AI-written)
 
 🔤 1,010,469 Input Tokens, 50,110 Output Tokens
 
@@ -92,14 +92,14 @@ Claude Code              1 hr 37 mins        ███████░░░░�
 GLM                      477 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 69.59% of written lines came from AI
+⚖️ Balanced with AI — 58.19% of written lines came from AI
 📝 Concise Prompter — average 113 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 56.32% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 71.04% of changed lines were hand-edited
 ```
 
 
- Last Updated on 15/12/2026 18:57:06 UTC
+ Last Updated on 16/12/2026 11:30:17 UTC
 <!--END_SECTION:waka-->
 
 ## License
